@@ -101,9 +101,6 @@
   "overrides": {
     "@oclif/core": {
       "minimatch": "^11.0.10"
-    },
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.10"
     }
   }
 }
