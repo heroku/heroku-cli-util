@@ -1,5 +1,15 @@
 # Changelog
 
+## [10.10.5](https://github.com/heroku/heroku-cli-util/compare/heroku-cli-util-v10.10.4...heroku-cli-util-v10.10.5) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#432](https://github.com/heroku/heroku-cli-util/issues/432)) ([0e0d211](https://github.com/heroku/heroku-cli-util/commit/0e0d211c35831e4729ab62ab633b486ed36daa3e))
+* bump glob and rimraf ([#434](https://github.com/heroku/heroku-cli-util/issues/434)) ([61dbdbc](https://github.com/heroku/heroku-cli-util/commit/61dbdbc26000d29a544e426b9743e9a6cdfcf8a8))
+* bump ws from 8.21.0 to 8.23.1 ([#433](https://github.com/heroku/heroku-cli-util/issues/433)) ([f389a0e](https://github.com/heroku/heroku-cli-util/commit/f389a0e0f6a29ab87da0316d35ac6fcb026e1154))
+* override minimatch and glob to patched majors (security) ([#437](https://github.com/heroku/heroku-cli-util/issues/437)) ([71cadd9](https://github.com/heroku/heroku-cli-util/commit/71cadd902f88a0f4d207ad0251faca8c8e2ffc06))
+
 ## [10.10.4](https://github.com/heroku/heroku-cli-util/compare/heroku-cli-util-v10.10.3...heroku-cli-util-v10.10.4) (2026-11-20)
 
 
