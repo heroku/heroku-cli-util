@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.10.6](https://github.com/heroku/heroku-cli-util/compare/heroku-cli-util-v10.10.5...heroku-cli-util-v10.10.6) (2026-12-22)
+
+
+### Dependencies
+
+* bump semver ([#442](https://github.com/heroku/heroku-cli-util/issues/442)) ([821b3cb](https://github.com/heroku/heroku-cli-util/commit/821b3cbcb4427716a86aa00ddd04c966eff36712))
+
 ## [10.10.5](https://github.com/heroku/heroku-cli-util/compare/heroku-cli-util-v10.10.4...heroku-cli-util-v10.10.5) (2026-12-10)
 
 
