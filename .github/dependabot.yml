@@ -32,3 +32,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # TODO(ts6): remove this ignore, together with the typescript ignore above, when this repo moves to TypeScript 6.
+      # @vitest/eslint-plugin 1.6.28+ requires TypeScript >=6 (and Node >=22) but shipped as a patch release, so
+      # `npm ci` fails with ERESOLVE on TypeScript 5. Upstream: https://github.com/vitest-dev/eslint-plugin-vitest/issues/985
+      - dependency-name: "@vitest/eslint-plugin"
+        versions: [">=1.6.28 <2.0.0"]
